@@ -207,7 +207,7 @@ form {
     box-shadow: none;
 }
 
-@media screen and (max-width: 400px) {
+@media screen and (max-width: 650px) {
     .container {
         height: calc(100vh - 40px);
     }
@@ -260,7 +260,7 @@ form {
     }
 }
 
-@media screen and (max-width: 650px) {
+@media screen and (max-width: 400px) {
     .form-box {
         padding: 20px;
     }
@@ -269,4 +269,5 @@ form {
         font-size: 30px;
     }
 }
+
 
